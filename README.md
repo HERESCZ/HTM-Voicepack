@@ -1,11 +1,11 @@
 # HTM Voicepack pro WoW Forever
 
-Ve WoW se potkávají hráči z celého světa. **HTM jsme vytvořili, aby ses s nimi mohl domluvit v češtině.** Když se s partou radíš o taktice nebo si s někým jen tak povídáš, anglické zprávy uslyšíš česky. Odpověď napíšeš vlastními slovy a HTM ji přeloží do angličtiny. Co odešleš, je na tobě.
+Ve WoW se potkávají hráči z celého světa. **HTM jsem vytvořil, aby ses s nimi mohl domluvit v češtině.** Když se s partou radíš o taktice nebo si s někým jen tak povídáš, anglické zprávy uslyšíš česky. Odpověď napíšeš vlastními slovy a HTM ji přeloží do angličtiny. Co odešleš, je na tobě.
 
 **HTM Voicepack** přidává k addonu [Hráči taky mluví](https://github.com/HERESCZ/Hraci-mluvi-taky-WoW-Forever-addon) 18 českých hlasů, 47 anglických profilů a překlad chatu mezi češtinou a angličtinou. Čtení i překlad běží přímo na počítači. Hlas může odpovídat rase a pohlaví mluvčího.
 
 **Stav projektu**  
-Voicepack 2.0.40 je v interním testu. Addon 2.0.39 jsme odeslali na CurseForge ke kontrole. Veřejný instalátor zatím není k dispozici. Samotný addon umí využít i systémové hlasy.
+Voicepack 2.0.40 je v interním testu. Addon 2.0.39 jsem odeslal na CurseForge ke kontrole. Veřejný instalátor zatím není k dispozici. Samotný addon umí využít i systémové hlasy.
 
 ## Jak vypadá HTM ve hře
 
@@ -15,7 +15,7 @@ Voicepack 2.0.40 je v interním testu. Addon 2.0.39 jsme odeslali na CurseForge 
 | **Výběr kanálů** | **Překlad zpráv** |
 | [![Zvýrazněný výběr kanálů pro čtení](docs/ukazky/03-chaty.jpg)](docs/ukazky/03-chaty.jpg) | [![Překlad příchozích zpráv a odpovědí](docs/ukazky/04-preklad.jpg)](docs/ukazky/04-preklad.jpg) |
 
-Kliknutím obrázek zvětšíš. Záběry z verze 2.0.35 pocházejí z videa HeresCZ. Ve verzi 2.0.39 najdeš také posuvník výšky hlasu v půltónech, volbu **Guilda** místo **Cech** a klávesu **F8** pro překlad odpovědi.
+Kliknutím obrázek zvětšíš. Záběry z verze 2.0.35 pocházejí z mého videa. Ve verzi 2.0.39 najdeš také posuvník výšky hlasu v půltónech, volbu **Guilda** místo **Cech** a klávesu **F8** pro překlad odpovědi.
 
 ## Jak začít po vydání
 
@@ -57,7 +57,7 @@ Projekt je nezávislý a není přidružen ke společnosti Blizzard Entertainmen
 
 ## English guide
 
-We built HTM so that language doesn't get in the way of playing together. Whether you're planning a boss fight, trading or just chatting, the voicepack lets you hear English messages in Czech and write your reply in Czech. HTM translates it into English for you to review and send.
+I built HTM so that language doesn't get in the way of playing together. Whether you're planning a boss fight, trading or just chatting, the voicepack lets you hear English messages in Czech and write your reply in Czech. HTM translates it into English for you to review and send.
 
 ### Install and test
 
@@ -70,4 +70,4 @@ We built HTM so that language doesn't get in the way of playing together. Whethe
 
 - In `/htm`, open **Preklad** to enable English-to-Czech translation for incoming messages. For Czech-to-English replies, type in chat, press **Shift+Enter** or **F8**, then paste with **Ctrl+V** when prompted. Check the text and channel before pressing **Enter**. Translation replaces your clipboard. HTM never sends the message for you.
 - Update the addon through CurseForge. Close WoW before running a newer voicepack installer. If voices are missing, use **Ověřit hlasy** to verify them, then **Opravit balíček** to repair the installation if needed. Restart the game.
-- The screenshots above show 2.0.35 with highlights from the HeresCZ video. Version 2.0.39 also supports pitch adjustments in semitones, labels guild chat **Guilda** and adds **F8** as a translation shortcut.
+- The screenshots above show 2.0.35 with highlights from my video. Version 2.0.39 also supports pitch adjustments in semitones, labels guild chat **Guilda** and adds **F8** as a translation shortcut.
