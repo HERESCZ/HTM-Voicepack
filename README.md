@@ -2,10 +2,10 @@
 
 Ve WoW se potkávají hráči z celého světa. **HTM jsem vytvořil, aby ses s nimi mohl domluvit v češtině.** Když se s partou radíš o taktice nebo si s někým jen tak povídáš, anglické zprávy uslyšíš česky. Odpověď napíšeš vlastními slovy a HTM ji přeloží do angličtiny. Co odešleš, je na tobě.
 
-**HTM Voicepack** přidává k addonu [Hráči taky mluví](https://github.com/HERESCZ/Hraci-mluvi-taky-WoW-Forever-addon) 18 českých hlasů, 47 anglických profilů a překlad chatu mezi češtinou a angličtinou. Čtení i překlad běží přímo na počítači. Hlas může odpovídat rase a pohlaví mluvčího.
+**HTM Voicepack** přidává k addonu [Hráči taky mluví](https://www.curseforge.com/wow/addons/htm-players-speak-too) 18 českých hlasů, 47 anglických profilů a překlad chatu mezi češtinou a angličtinou. Čtení i překlad běží přímo na počítači. Hlas může odpovídat rase a pohlaví mluvčího.
 
 **Stav projektu**  
-Voicepack 2.0.40 je v interním testu. Addon 2.0.39 jsem odeslal na CurseForge ke kontrole. Veřejný instalátor zatím není k dispozici. Samotný addon umí využít i systémové hlasy.
+Ukázky všech 18 českých hlasů najdeš na [webu HTM](https://htm-wow.pages.dev/). Addon 2.0.41 jsem odeslal na [CurseForge](https://www.curseforge.com/wow/addons/htm-players-speak-too). Instalačku 2.0.41 připravuji k vydání. Samotný addon umí využít i systémové hlasy.
 
 ## Jak vypadá HTM ve hře
 
@@ -21,7 +21,7 @@ Kliknutím obrázek zvětšíš. Záběry z verze 2.0.35 pocházejí z mého vid
 
 1. **Zavři WoW.** V CurseForge vyber WoW Forever a nainstaluj addon **HTM – Players Speak Too**. Pro ruční instalaci patří složka `HraciTakyMluvi` přímo do `_forever_\Interface\AddOns\`.
 2. **Stáhni hlasový balíček** pro Windows x64 z [Releases](https://github.com/HERESCZ/HTM-Voicepack/releases). Vyber `HTM-Instalace-<verze>.exe`. Archivy „Source code“ jsou pro vývojáře. Připrav si 8 GB volného místa na systémovém disku a 3 GB v cílovém umístění.
-3. **Zkontroluj vydavatele a kontrolní součet** uvedený u vydání. Pokud Windows instalaci zablokují nebo chybí očekávaný podpis, instalaci zruš. Nevypínej ochranu systému a nepřidávej ručně žádné certifikáty.
+3. **Ověř SHA-256** podle souboru `SHA256SUMS.txt` v příslušném vydání. Instalačka 2.0.41 nemá veřejný podpis vydavatele. Při neshodě ji nespouštěj. Nevypínej ochranu Windows.
 4. **Spusť instalační program** a zvol **Instalovat**. Ponech výchozí složku, případně vyber vlastní složku na místním pevném disku NTFS. Hlasový balíček instaluj mimo herní AddOns. Windows ho zpřístupní hře automaticky.
 5. **Spusť WoW** a v chatu vyzkoušej `/htm test cz` a `/htm test en`. Přes `/htm rasy` ověříš dostupné hlasy a v `/htm chaty` vybereš čtené kanály.
 
@@ -38,20 +38,20 @@ HTM zprávy samo neodesílá. Překladač kombinuje místní jazykové modely s 
 
 ## Aktualizace a řešení potíží
 
-- **Addon** aktualizuj přes CurseForge. **Voicepack s překladačem** aktualizuj novým instalátorem při zavřené hře. Rozpoznanou instalaci HTM najde podle údajů ve Windows a nahradí ji v původním umístění. Předem nic nemaž.
+- **Addon** aktualizuj přes CurseForge. **Voicepack s překladačem** aktualizuj novým instalátorem při zavřené hře. Rozpoznanou instalaci HTM najde podle údajů ve Windows a nabídne její umístění. Při přechodu ze staršího MSI můžeš vybrat i novou prázdnou složku. Předem nic nemaž.
 - **Chybí hlasy?** Úplně zavři WoW. Spusť stejnou verzi instalátoru a vyber **Ověřit hlasy**. V případě potřeby použij **Opravit balíček**. Potom znovu spusť hru.
 - **Chybí Visual C++?** Nainstaluj [aktuální Visual C++ v14 x64 od Microsoftu](https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist) a instalaci zopakuj.
 - **Odinstalace** je dostupná ve Windows v seznamu nainstalovaných aplikací. Odebrání hlasů ponechá addon i nastavení postav.
 
 ## Jak to funguje
 
-Addon předává zvolený text hlasům dostupným ve hře přes rozhraní Windows SAPI. Windows nabízejí 36 položek pro devět ras, dvě pohlaví a dva jazyky. Některé anglické položky mají více profilů. Převod textu na řeč zajišťuje Piper VITS s ONNX Runtime. Překlad používá lokální OPUS-MT a CTranslate2. Složku s modely nemusíš ve hře hledat ani ručně nastavovat.
+Addon předává zvolený text hlasům dostupným ve hře přes rozhraní Windows SAPI. Windows nabízejí 36 položek pro devět ras, dvě pohlaví a dva jazyky. Některé položky mají více profilů. Ork a troll mají dvě volby. Gnóm, tauren, nemrtvý a nemrtvá si zachovávají původní hlas a nabízejí i druhý hlas na vyzkoušení. Převod textu na řeč zajišťuje Piper VITS s ONNX Runtime. Překlad používá lokální OPUS-MT a CTranslate2. Složku s modely nemusíš ve hře hledat ani ručně nastavovat.
 
 ## Soukromí a licence
 
 Při hraní se vybrané zprávy zpracovávají místně. Před streamem si zkontroluj čtené kanály, šeptání i titulky. Schránka může obsahovat soukromé zprávy.
 
-Kód HTM pro hlasy a instalátor používá GPL-3.0-or-later, samostatný překladač licenci MIT. Základem češtiny je [Kasandra od Ondřeje Šimka](https://huggingface.co/ondrazarici/Cassandra-Kasandra-piper-cz), angličtina vychází z [LibriTTS-R](https://www.openslr.org/141/). Původní materiály pod [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) si zachovávají své podmínky. HTM upravuje váhy, přednes a časování jednotlivých hlasů. Výsledné modely mají vlastní oznámení o právech v `licenses/MODEL-CHANGES.txt`. Převzaté knihovny, slovníky a další části se řídí vlastními licencemi.
+Kód HTM pro hlasy a instalátor používá GPL-3.0-or-later, samostatný překladač licenci MIT. České hlasy vycházejí z modelů [Jirka](https://huggingface.co/rhasspy/piper-voices/tree/main/cs/cs_CZ/jirka/medium), [Joe](https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/joe/medium) a [Kasandra od Ondřeje Šimka](https://huggingface.co/ondrazarici/Cassandra-Kasandra-piper-cz), angličtina vychází z [LibriTTS-R](https://www.openslr.org/141/). Původní materiály pod [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) si zachovávají své podmínky. HTM upravuje váhy, přednes a časování jednotlivých hlasů. Výsledné modely mají vlastní oznámení o právech v `licenses/MODEL-CHANGES.txt`. Převzaté knihovny, slovníky a další části se řídí vlastními licencemi.
 
 Projekt je nezávislý a není přidružen ke společnosti Blizzard Entertainment.
 
@@ -61,8 +61,8 @@ I built HTM so that language doesn't get in the way of playing together. Whether
 
 ### Install and test
 
-1. Close WoW. Install **HTM – Players Speak Too** for **WoW Forever** through CurseForge when available. For manual installation, extract the `HraciTakyMluvi` folder into `_forever_\Interface\AddOns\`. The folder should contain `HraciTakyMluvi.toc`.
-2. System voices work on their own. The optional **HTM Voicepack** adds 18 Czech voices, 47 English profiles and local translation. **There is no public installer yet.** Once released, use the signed Windows x64 installer from Voicepack Releases. Check the publisher and checksum. If Windows blocks it or the signature is missing, cancel the installation.
+1. Close WoW. Install **HTM – Players Speak Too** for **WoW Forever** through [CurseForge](https://www.curseforge.com/wow/addons/htm-players-speak-too). For manual installation, extract the `HraciTakyMluvi` folder into `_forever_\Interface\AddOns\`. The folder should contain `HraciTakyMluvi.toc`.
+2. System voices work on their own. The optional **HTM Voicepack** adds 18 Czech voices, 47 English profiles and local translation. **There is no public installer yet.** Version 2.0.41 has no public publisher signature. Verify the SHA-256 checksum before running it. Do not disable Windows protections.
 3. Install the voicepack outside AddOns on a local NTFS drive. Start WoW and enable HTM. Try `/htm test cz` and `/htm test en`. Use `/htm rasy` to list voices and `/htm hlas` to preview a profile. Zero preserves the original sound.
 4. Choose channels with `/htm chaty`. Check whispers and subtitles before streaming. Use `/htm stop` to stop playback.
 
