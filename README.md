@@ -5,7 +5,7 @@ Ve WoW se potkávají hráči z celého světa. **HTM jsem vytvořil, aby ses s 
 **HTM Voicepack** přidává k addonu [Hráči taky mluví](https://www.curseforge.com/wow/addons/htm-players-speak-too) 18 českých hlasů, 47 anglických profilů a překlad chatu mezi češtinou a angličtinou. Čtení i překlad běží přímo na počítači. Hlas může odpovídat rase a pohlaví mluvčího.
 
 **Stav projektu**  
-Ukázky všech 18 českých hlasů najdeš na [webu HTM](https://htm-wow.pages.dev/). Addon 2.0.41 jsem odeslal na [CurseForge](https://www.curseforge.com/wow/addons/htm-players-speak-too). Instalačku 2.0.41 připravuji k vydání. Samotný addon umí využít i systémové hlasy.
+Ukázky všech 18 českých hlasů najdeš na [webu HTM](https://htm-wow.pages.dev/). Addon 2.0.41 jsem odeslal na [CurseForge](https://www.curseforge.com/wow/addons/htm-players-speak-too). [Stáhnout HTM 2.0.41 pro Windows x64](https://github.com/HERESCZ/HTM-Voicepack/releases/download/v2.0.41/HTM-Instalace-2.0.41.exe) (1,72 GiB). Samotný addon umí využít i systémové hlasy.
 
 ## Jak vypadá HTM ve hře
 
@@ -20,7 +20,7 @@ Kliknutím obrázek zvětšíš. Záběry z verze 2.0.35 pocházejí z mého vid
 ## Jak začít po vydání
 
 1. **Zavři WoW.** V CurseForge vyber WoW Forever a nainstaluj addon **HTM – Players Speak Too**. Pro ruční instalaci patří složka `HraciTakyMluvi` přímo do `_forever_\Interface\AddOns\`.
-2. **Stáhni hlasový balíček** pro Windows x64 z [Releases](https://github.com/HERESCZ/HTM-Voicepack/releases). Vyber `HTM-Instalace-<verze>.exe`. Archivy „Source code“ jsou pro vývojáře. Připrav si 8 GB volného místa na systémovém disku a 3 GB v cílovém umístění.
+2. **Stáhni hlasový balíček** pro Windows x64 z [Releases](https://github.com/HERESCZ/HTM-Voicepack/releases). Vyber `HTM-Instalace-2.0.41.exe`. Archivy „Source code“ jsou pro vývojáře. Připrav si 8 GB volného místa na systémovém disku a 3 GB v cílovém umístění.
 3. **Ověř SHA-256** podle souboru `SHA256SUMS.txt` v příslušném vydání. Instalačka 2.0.41 nemá veřejný podpis vydavatele. Při neshodě ji nespouštěj. Nevypínej ochranu Windows.
 4. **Spusť instalační program** a zvol **Instalovat**. Ponech výchozí složku, případně vyber vlastní složku na místním pevném disku NTFS. Hlasový balíček instaluj mimo herní AddOns. Windows ho zpřístupní hře automaticky.
 5. **Spusť WoW** a v chatu vyzkoušej `/htm test cz` a `/htm test en`. Přes `/htm rasy` ověříš dostupné hlasy a v `/htm chaty` vybereš čtené kanály.
@@ -62,7 +62,7 @@ I built HTM so that language doesn't get in the way of playing together. Whether
 ### Install and test
 
 1. Close WoW. Install **HTM – Players Speak Too** for **WoW Forever** through [CurseForge](https://www.curseforge.com/wow/addons/htm-players-speak-too). For manual installation, extract the `HraciTakyMluvi` folder into `_forever_\Interface\AddOns\`. The folder should contain `HraciTakyMluvi.toc`.
-2. System voices work on their own. The optional **HTM Voicepack** adds 18 Czech voices, 47 English profiles and local translation. **There is no public installer yet.** Version 2.0.41 has no public publisher signature. Verify the SHA-256 checksum before running it. Do not disable Windows protections.
+2. System voices work on their own. The optional **HTM Voicepack** adds 18 Czech voices, 47 English profiles and local translation. [Download HTM 2.0.41 for Windows x64](https://github.com/HERESCZ/HTM-Voicepack/releases/download/v2.0.41/HTM-Instalace-2.0.41.exe). Version 2.0.41 has no public publisher signature. Verify the SHA-256 checksum before running it. Do not disable Windows protections.
 3. Install the voicepack outside AddOns on a local NTFS drive. Start WoW and enable HTM. Try `/htm test cz` and `/htm test en`. Use `/htm rasy` to list voices and `/htm hlas` to preview a profile. Zero preserves the original sound.
 4. Choose channels with `/htm chaty`. Check whispers and subtitles before streaming. Use `/htm stop` to stop playback.
 
